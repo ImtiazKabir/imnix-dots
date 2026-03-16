@@ -21,6 +21,7 @@
     vim
     xclip
     qutebrowser
+    tmux
   ];
 
 
